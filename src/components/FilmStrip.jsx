@@ -2,12 +2,12 @@ import React, { useRef } from "react";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 
 const images = [
-  "/albums/singdha/DSC00414.JPG",
-  "/albums/harish-wedding/AVP08083.JPG",
-  "/albums/harish-haldi/GK404208.JPG",
-  "/albums/harish-engagement/AVP00030.JPG",
-  "/albums/singdha/DSC09410.JPG",
-  "/albums/harish-wedding/AVP09125.JPG",
+  "albums/singdha/DSC00414.JPG",
+  "albums/harish-wedding/AVP08083.JPG",
+  "albums/harish-haldi/GK404208.JPG",
+  "albums/harish-engagement/AVP00030.JPG",
+  "albums/singdha/DSC09410.JPG",
+  "albums/harish-wedding/AVP09125.JPG",
 ];
 
 const FilmStrip = () => {
