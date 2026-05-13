@@ -11,6 +11,16 @@ const App = () => {
   const [loading, setLoading] = useState(true);
   const [currentPage, setCurrentPage] = useState('home');
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [selectedAlbum, setSelectedAlbum] = useState(null);
+
+  // Close gallery on escape key
+  useEffect(() => {
+    const handleEsc = (event) => {
+      if (event.keyCode === 27) setSelectedAlbum(null);
+    };
+    window.addEventListener('keydown', handleEsc);
+    return () => window.removeEventListener('keydown', handleEsc);
+  }, []);
 
   return (
     <div className="bg-primary min-h-screen selection:bg-accent selection:text-primary overflow-x-hidden">
